@@ -1,0 +1,235 @@
+﻿fetching Dukascopy M1 2y (cached after first run) ...
+2026-12-14 13:34:42,944 - dukascopy - INFO - Downloading XAU/USD | candles | 2024-12-14T08:04:42.939849+00:00 to 2025-01-14T08:04:42.939849+00:00
+2026-12-14 13:34:44,904 - dukascopy - INFO - Download progress: 100.0% | 1 batches | 26455 records | 2025-01-14T08:04:00+00:00
+2026-12-14 13:34:46,859 - dukascopy - INFO - Download complete: 26455 candles in 2 batches
+fetched 2024-12-14..2025-01-14: 26455 (total 26455)
+2026-12-14 13:34:46,872 - dukascopy - INFO - Downloading XAU/USD | candles | 2025-01-14T08:04:42.939849+00:00 to 2025-02-14T08:04:42.939849+00:00
+2026-12-14 13:34:48,445 - dukascopy - INFO - Download progress: 96.3% | 1 batches | 30000 records | 2025-02-13T04:51:00+00:00
+2026-12-14 13:34:49,210 - dukascopy - INFO - Download progress: 100.0% | 2 batches | 31573 records | 2025-02-14T08:04:00+00:00
+2026-12-14 13:34:49,851 - dukascopy - INFO - Download complete: 31573 candles in 3 batches
+fetched 2025-01-14..2025-02-14: 31573 (total 58028)
+2026-12-14 13:34:49,868 - dukascopy - INFO - Downloading XAU/USD | candles | 2025-02-14T08:04:42.939849+00:00 to 2025-03-17T08:04:42.939849+00:00
+2026-12-14 13:34:51,842 - dukascopy - INFO - Download progress: 100.0% | 1 batches | 28886 records | 2025-03-17T08:04:00+00:00
+2026-12-14 13:34:54,275 - dukascopy - INFO - Download complete: 28886 candles in 2 batches
+fetched 2025-02-14..2025-03-17: 28886 (total 86914)
+2026-12-14 13:34:54,292 - dukascopy - INFO - Downloading XAU/USD | candles | 2025-03-17T08:04:42.939849+00:00 to 2025-04-17T08:04:42.939849+00:00
+2026-12-14 13:34:55,936 - dukascopy - INFO - Download progress: 96.0% | 1 batches | 30000 records | 2025-04-16T02:11:00+00:00
+2026-12-14 13:34:56,869 - dukascopy - INFO - Download progress: 100.0% | 2 batches | 31729 records | 2025-04-17T08:04:00+00:00
+2026-12-14 13:34:57,827 - dukascopy - INFO - Download complete: 31729 candles in 3 batches
+fetched 2025-03-17..2025-04-17: 31729 (total 118643)
+2026-12-14 13:34:57,847 - dukascopy - INFO - Downloading XAU/USD | candles | 2025-04-17T08:04:42.939849+00:00 to 2025-05-18T08:04:42.939849+00:00
+2026-12-14 13:34:59,379 - dukascopy - INFO - Download progress: 95.3% | 1 batches | 28353 records | 2025-05-16T20:59:00+00:00
+2026-12-14 13:35:00,356 - dukascopy - INFO - Download complete: 28353 candles in 2 batches
+fetched 2025-04-17..2025-05-18: 28353 (total 146996)
+2026-12-14 13:35:00,374 - dukascopy - INFO - Downloading XAU/USD | candles | 2025-05-18T08:04:42.939849+00:00 to 2025-06-18T08:04:42.939849+00:00
+2026-12-14 13:35:02,255 - dukascopy - INFO - Download progress: 98.0% | 1 batches | 30000 records | 2025-06-17T17:30:00+00:00
+2026-12-14 13:35:04,018 - dukascopy - INFO - Download progress: 100.0% | 2 batches | 30814 records | 2025-06-18T08:04:00+00:00
+2026-12-14 13:35:05,687 - dukascopy - INFO - Download complete: 30814 candles in 3 batches
+fetched 2025-05-18..2025-06-18: 30814 (total 177810)
+2026-12-14 13:35:05,705 - dukascopy - INFO - Downloading XAU/USD | candles | 2025-06-18T08:04:42.939849+00:00 to 2025-07-19T08:04:42.939849+00:00
+2026-12-14 13:35:07,273 - dukascopy - INFO - Download progress: 96.8% | 1 batches | 30000 records | 2025-07-18T08:38:00+00:00
+2026-12-14 13:35:08,074 - dukascopy - INFO - Download progress: 98.5% | 2 batches | 30741 records | 2025-07-18T20:59:00+00:00
+2026-12-14 13:35:08,825 - dukascopy - INFO - Download complete: 30741 candles in 3 batches
+fetched 2025-06-18..2025-07-19: 30741 (total 208551)
+2026-12-14 13:35:08,843 - dukascopy - INFO - Downloading XAU/USD | candles | 2025-07-19T08:04:42.939849+00:00 to 2025-08-19T08:04:42.939849+00:00
+2026-12-14 13:35:11,489 - dukascopy - INFO - Download progress: 100.0% | 1 batches | 29578 records | 2025-08-19T08:04:00+00:00
+2026-12-14 13:35:13,617 - dukascopy - INFO - Download complete: 29578 candles in 2 batches
+fetched 2025-07-19..2025-08-19: 29578 (total 238129)
+2026-12-14 13:35:13,653 - dukascopy - INFO - Downloading XAU/USD | candles | 2025-08-19T08:04:42.939849+00:00 to 2025-09-19T08:04:42.939849+00:00
+2026-12-14 13:35:15,353 - dukascopy - INFO - Download progress: 96.3% | 1 batches | 30000 records | 2025-09-18T04:39:00+00:00
+2026-12-14 13:35:16,153 - dukascopy - INFO - Download progress: 100.0% | 2 batches | 31585 records | 2025-09-19T08:04:00+00:00
+2026-12-14 13:35:17,087 - dukascopy - INFO - Download complete: 31585 candles in 3 batches
+fetched 2025-08-19..2025-09-19: 31585 (total 269714)
+2026-12-14 13:35:17,106 - dukascopy - INFO - Downloading XAU/USD | candles | 2025-09-19T08:04:42.939849+00:00 to 2025-10-20T08:04:42.939849+00:00
+2026-12-14 13:35:19,410 - dukascopy - INFO - Download progress: 100.0% | 1 batches | 28980 records | 2025-10-20T08:04:00+00:00
+2026-12-14 13:35:21,118 - dukascopy - INFO - Download complete: 28980 candles in 2 batches
+fetched 2025-09-19..2025-10-20: 28980 (total 298694)
+2026-12-14 13:35:21,137 - dukascopy - INFO - Downloading XAU/USD | candles | 2025-10-20T08:04:42.939849+00:00 to 2025-11-20T08:04:42.939849+00:00
+2026-12-14 13:35:23,200 - dukascopy - INFO - Download progress: 96.1% | 1 batches | 30000 records | 2025-11-19T03:04:00+00:00
+2026-12-14 13:35:24,628 - dukascopy - INFO - Download progress: 100.0% | 2 batches | 31680 records | 2025-11-20T08:04:00+00:00
+2026-12-14 13:35:26,263 - dukascopy - INFO - Download complete: 31680 candles in 3 batches
+fetched 2025-10-20..2025-11-20: 31680 (total 330374)
+2026-12-14 13:35:26,281 - dukascopy - INFO - Downloading XAU/USD | candles | 2025-11-20T08:04:42.939849+00:00 to 2025-12-21T08:04:42.939849+00:00
+2026-12-14 13:35:27,955 - dukascopy - INFO - Download progress: 95.4% | 1 batches | 29479 records | 2025-12-19T21:59:00+00:00
+2026-12-14 13:35:28,954 - dukascopy - INFO - Download complete: 29479 candles in 2 batches
+fetched 2025-11-20..2025-12-21: 29479 (total 359853)
+2026-12-14 13:35:28,993 - dukascopy - INFO - Downloading XAU/USD | candles | 2025-12-21T08:04:42.939849+00:00 to 2026-01-21T08:04:42.939849+00:00
+2026-12-14 13:35:32,626 - dukascopy - INFO - Download progress: 100.0% | 1 batches | 27792 records | 2026-01-21T08:04:00+00:00
+2026-12-14 13:35:36,681 - dukascopy - INFO - Download complete: 27792 candles in 2 batches
+fetched 2025-12-21..2026-01-21: 27792 (total 387645)
+2026-12-14 13:35:36,698 - dukascopy - INFO - Downloading XAU/USD | candles | 2026-01-21T08:04:42.939849+00:00 to 2026-02-21T08:04:42.939849+00:00
+2026-12-14 13:35:38,257 - dukascopy - INFO - Download progress: 96.3% | 1 batches | 30000 records | 2026-02-20T04:53:00+00:00
+2026-12-14 13:35:39,219 - dukascopy - INFO - Download progress: 98.6% | 2 batches | 31026 records | 2026-02-20T21:59:00+00:00
+2026-12-14 13:35:40,384 - dukascopy - INFO - Download complete: 31026 candles in 3 batches
+fetched 2026-01-21..2026-02-21: 31026 (total 418671)
+2026-12-14 13:35:40,405 - dukascopy - INFO - Downloading XAU/USD | candles | 2026-02-21T08:04:42.939849+00:00 to 2026-03-24T08:04:42.939849+00:00
+2026-12-14 13:35:43,148 - dukascopy - INFO - Download progress: 100.0% | 1 batches | 29579 records | 2026-03-24T08:04:00+00:00
+2026-12-14 13:35:44,928 - dukascopy - INFO - Download complete: 29579 candles in 2 batches
+fetched 2026-02-21..2026-03-24: 29579 (total 448250)
+2026-12-14 13:35:44,946 - dukascopy - INFO - Downloading XAU/USD | candles | 2026-03-24T08:04:42.939849+00:00 to 2026-04-24T08:04:42.939849+00:00
+2026-12-14 13:35:47,102 - dukascopy - INFO - Download progress: 99.2% | 1 batches | 30000 records | 2026-04-24T02:10:00+00:00
+2026-12-14 13:35:50,344 - dukascopy - INFO - Download progress: 100.0% | 2 batches | 30354 records | 2026-04-24T08:04:00+00:00
+2026-12-14 13:35:53,294 - dukascopy - INFO - Download complete: 30354 candles in 3 batches
+fetched 2026-03-24..2026-04-24: 30354 (total 478604)
+2026-12-14 13:35:53,313 - dukascopy - INFO - Downloading XAU/USD | candles | 2026-04-24T08:04:42.939849+00:00 to 2026-05-25T08:04:42.939849+00:00
+2026-12-14 13:35:55,555 - dukascopy - INFO - Download progress: 100.0% | 1 batches | 28980 records | 2026-05-25T08:04:00+00:00
+2026-12-14 13:35:57,398 - dukascopy - INFO - Download complete: 28980 candles in 2 batches
+fetched 2026-04-24..2026-05-25: 28980 (total 507584)
+2026-12-14 13:35:57,416 - dukascopy - INFO - Downloading XAU/USD | candles | 2026-05-25T08:04:42.939849+00:00 to 2026-06-25T08:04:42.939849+00:00
+2026-12-14 13:36:02,888 - dukascopy - INFO - Download progress: 96.8% | 1 batches | 30000 records | 2026-06-24T08:38:00+00:00
+2026-12-14 13:36:05,960 - dukascopy - INFO - Download progress: 100.0% | 2 batches | 31346 records | 2026-06-25T08:04:00+00:00
+2026-12-14 13:36:08,719 - dukascopy - INFO - Download complete: 31346 candles in 3 batches
+fetched 2026-05-25..2026-06-25: 31346 (total 538930)
+2026-12-14 13:36:08,739 - dukascopy - INFO - Downloading XAU/USD | candles | 2026-06-25T08:04:42.939849+00:00 to 2026-07-26T08:04:42.939849+00:00
+2026-12-14 13:36:10,265 - dukascopy - INFO - Download progress: 95.3% | 1 batches | 29514 records | 2026-07-24T20:59:00+00:00
+2026-12-14 13:36:10,924 - dukascopy - INFO - Download complete: 29514 candles in 2 batches
+fetched 2026-06-25..2026-07-26: 29514 (total 568444)
+2026-12-14 13:36:10,941 - dukascopy - INFO - Downloading XAU/USD | candles | 2026-07-26T08:04:42.939849+00:00 to 2026-08-26T08:04:42.939849+00:00
+2026-12-14 13:36:22,416 - dukascopy - INFO - Download progress: 97.7% | 1 batches | 30000 records | 2026-08-25T14:59:00+00:00
+2026-12-14 13:36:30,995 - dukascopy - INFO - Download progress: 100.0% | 2 batches | 30965 records | 2026-08-26T08:04:00+00:00
+2026-12-14 13:36:35,816 - dukascopy - INFO - Download complete: 30965 candles in 3 batches
+fetched 2026-07-26..2026-08-26: 30965 (total 599409)
+2026-12-14 13:36:35,835 - dukascopy - INFO - Downloading XAU/USD | candles | 2026-08-26T08:04:42.939849+00:00 to 2026-09-26T08:04:42.939849+00:00
+2026-12-14 13:36:43,153 - dukascopy - INFO - Download progress: 96.3% | 1 batches | 30000 records | 2026-09-25T04:35:00+00:00
+2026-12-14 13:36:59,671 - dukascopy - INFO - Download progress: 98.5% | 2 batches | 30984 records | 2026-09-25T20:59:00+00:00
+2026-12-14 13:37:05,621 - dukascopy - INFO - Download complete: 30984 candles in 3 batches
+fetched 2026-08-26..2026-09-26: 30984 (total 630393)
+2026-12-14 13:37:05,663 - dukascopy - INFO - Downloading XAU/USD | candles | 2026-09-26T08:04:42.939849+00:00 to 2026-10-27T08:04:42.939849+00:00
+2026-12-14 13:37:11,278 - dukascopy - INFO - Download progress: 100.0% | 1 batches | 29584 records | 2026-10-27T08:04:00+00:00
+2026-12-14 13:37:14,567 - dukascopy - INFO - Download complete: 29584 candles in 2 batches
+fetched 2026-09-26..2026-10-27: 29584 (total 659977)
+2026-12-14 13:37:14,587 - dukascopy - INFO - Downloading XAU/USD | candles | 2026-10-27T08:04:42.939849+00:00 to 2026-11-27T08:04:42.939849+00:00
+2026-12-14 13:37:16,321 - dukascopy - INFO - Download progress: 96.1% | 1 batches | 30000 records | 2026-11-26T03:04:00+00:00
+2026-12-14 13:37:16,938 - dukascopy - INFO - Download progress: 100.0% | 2 batches | 31530 records | 2026-11-27T08:04:00+00:00
+2026-12-14 13:37:17,566 - dukascopy - INFO - Download complete: 31530 candles in 3 batches
+fetched 2026-10-27..2026-11-27: 31530 (total 691507)
+2026-12-14 13:37:17,588 - dukascopy - INFO - Downloading XAU/USD | candles | 2026-11-27T08:04:42.939849+00:00 to 2026-12-14T08:04:42.939849+00:00
+2026-12-14 13:37:18,898 - dukascopy - INFO - Download progress: 100.0% | 1 batches | 15045 records | 2026-12-14T08:04:00+00:00
+2026-12-14 13:37:19,044 - dukascopy - INFO - Download complete: 15045 candles in 2 batches
+fetched 2026-11-27..2026-12-14: 15045 (total 706552)
+cached Dukascopy M1: 706551 bars -> C:\ORC\bonzo_system\validation\duka_xauusd_m1_2y.csv
+H1=11788 M5=141337 M1=706551
+TJL2 candidates=2712 activated=2644 QML anchor candidates(non-exec R1)=5309
+streaming M1 tracker ...
+replaying ...
+{
+  "sl_mode": "sweep",
+  "data": {
+    "H1": 11788,
+    "M5": 141337,
+    "M1": 706551,
+    "from": "2024-12-16T04:30:00",
+    "to": "2026-12-14T13:30:00",
+    "scope_note": "Dukascopy XAU/USD BID M1 full 2y depth (dukascopy-python v1 feed), M5/H1 aggregated from M1. First 1000 M1 bars = tracker warmup (no confirmations). Pre-window D03 extensions not retro-applied (U8-B). Dukascopy prices may differ slightly from the live MT5 broker feed.",
+    "M5_from": "2024-12-16T04:30:00",
+    "M1_from": "2024-12-16T04:30:00"
+  },
+  "events": {
+    "episodes": 46079,
+    "confirmations_m1": 3851,
+    "confirmations_m5": 762,
+    "eligible": 1204,
+    "rejected_no_tjl1": 0,
+    "rejected_occupied": 280,
+    "rejected_tp_side": 550,
+    "invalidated_open_episodes": 272,
+    "rejected_repeat_zone": 2254,
+    "unclassified_m1_breaks": 8482,
+    "sweeps_returned": 1136,
+    "sweeps_excessive": 1366,
+    "rejected_sweep_setup": 0,
+    "rejected_broker_distance": 193,
+    "aoi_rebuilds": 11787,
+    "aoi_zones_created": 34255,
+    "aoi_episodes_started": 14168,
+    "aoi_exit_no_legs": 11557,
+    "aoi_exit_m1_only": 1498,
+    "aoi_exit_m5_only": 144,
+    "aoi_exit_both_legs_no_trade": 0,
+    "aoi_passthrough_up": 1204,
+    "aoi_passthrough_down": 1142,
+    "aoi_ended_by_rebuild": 839,
+    "aoi_direction_mismatch_skip": 38373,
+    "tjl2_candidates": 2712,
+    "tjl2_activated": 2644,
+    "qml_candidates_nonexecutable_R1": 5309,
+    "m1_mss_events": 59026,
+    "m1_choch_events": 29937
+  },
+  "metrics": {
+    "trades": 1203,
+    "wins": 649,
+    "win_rate_pct": 53.95,
+    "profit_factor": 0.87,
+    "expectancy_usd": -2.72,
+    "net_pnl": -3268.7,
+    "final_balance": 6731.3,
+    "max_drawdown_usd": 3430.18,
+    "max_consecutive_losses": 8,
+    "trades_per_month": 50.28,
+    "avg_stop_distance": 7.8148,
+    "avg_monetary_risk_usd": 51.5506,
+    "avg_reward_risk": 1.3486,
+    "sl_frequency_pct": 47.71
+  },
+  "breakdowns": {
+    "by_direction": {
+      "BUY": {
+        "trades": 619,
+        "net_pnl": -2092.06
+      },
+      "SELL": {
+        "trades": 584,
+        "net_pnl": -1176.64
+      }
+    },
+    "by_family": {
+      "TJL2": {
+        "trades": 1108,
+        "net_pnl": -3447.3
+      },
+      "AOI": {
+        "trades": 95,
+        "net_pnl": 178.6
+      }
+    },
+    "by_confirmation": {
+      "M1:MSS": {
+        "trades": 801,
+        "net_pnl": -4125.71
+      },
+      "M5:ENGULFING": {
+        "trades": 165,
+        "net_pnl": 297.24
+      },
+      "M1:CHoCH": {
+        "trades": 142,
+        "net_pnl": 381.17
+      },
+      "DUAL:M1+M5": {
+        "trades": 95,
+        "net_pnl": 178.6
+      }
+    },
+    "by_sl_basis": {
+      "ZONE_BOUNDARY": {
+        "trades": 1084,
+        "net_pnl": -3315.96
+      },
+      "SWEEP_EXTREME": {
+        "trades": 119,
+        "net_pnl": 47.26
+      }
+    }
+  },
+  "family": {
+    "TJL2": {
+      "trades": 1203,
+      "net": -3268.7
+    },
+    "QML": {
+      "trades": 0,
+      "candidates_nonexecutable_R1": 5309
+    }
+  }
+}

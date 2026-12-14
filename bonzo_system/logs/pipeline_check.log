@@ -1,0 +1,5 @@
+﻿demo=True currency=USD balance=885.0
+bid=3689.88 ask=3690.05 spread_pts=17 stops_level=70 filling_mode=2 vol_min=0.01
+order_check: OrderCheckResult(retcode=0, balance=885.0, equity=885.0, profit=0.0, margin=7.38, margin_free=877.62, margin_level=11991.869918699187, comment='Done', request=TradeRequest(action=1, magic=261214, order=0, symbol='XAUUSD', volume=0.01, price=3690.05, stoplimit=0.0, sl=3685.05, tp=3695.05, deviation=0, type=0, type_filling=1, type_time=0, expiration=0, comment='BONZO-PIPELINE-CHECK', position=0, position_by=0))
+retcode=0 comment='Done' margin=7.38
+positions_after_check: 0

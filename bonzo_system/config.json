@@ -1,0 +1,41 @@
+{
+  "status": "OWNER_APPROVED_2026-12-14",
+  "note": "Owner approved 2026-12-14 ('turn on trading'): proposed conservative demo limits accepted (1% risk/trade, max 0.10 lots, 1 position, <=30pt spread, 3% daily loss, 2% exposure). Service refuses execution unless execution_enabled=true AND owner_approved=true AND demo account re-verified at runtime.",
+  "execution_enabled": true,
+  "owner_approved": true,
+  "aoi_trading_enabled": true,
+  "risk": {
+    "risk_per_trade_pct": 1.0,
+    "max_volume": 0.10,
+    "max_positions": 1,
+    "max_spread_points": 30,
+    "max_daily_loss_pct": 3.0,
+    "max_total_exposure_pct": 2.0
+  },
+  "aoi": {
+    "timeframe": "M5",
+    "pivot_left": 2,
+    "pivot_right": 2,
+    "algorithm": "DBSCAN",
+    "metric": "pairwise square-root ATR-normalized distance",
+    "epsilon": 0.50,
+    "min_samples": 2,
+    "atr_period": 14,
+    "atr_status": "PROPOSED_R2_14_PERIOD_M5_AWAITING_OWNER_APPROVAL",
+    "role": "CONTEXTUAL_AND_TRADABLE_U10_V2_PARAMS",
+    "min_points_tradable": 4,
+    "purity": 0.75,
+    "confirm_mode": "dual"
+  },
+  "symbol_preference": ["XAUUSD"],
+  "magic": 261214,
+  "poll_seconds": 0.5,
+  "position_refresh_seconds": 15,
+  "lookbacks": {"H1": 1000, "M5": 300, "M1": 1500},
+  "simulation_assumptions": {
+    "note": "Historical-validation assumptions only (not broker facts, not strategy rules).",
+    "spread_price": 0.30,
+    "slippage_per_side_price": 0.05,
+    "commission_per_lot_per_side_usd": 0.50
+  }
+}

@@ -1,0 +1,125 @@
+﻿fetching full stored depth H1(2y range)/M5/M1(chunked) ...
+H1=11799 M5=99999 M1=99999
+TJL2 candidates=2719 activated=2651 QML anchor candidates(non-exec R1)=5299
+streaming M1 tracker ...
+replaying ...
+{
+  "sl_mode": "sweep",
+  "data": {
+    "H1": 11799,
+    "M5": 99999,
+    "M1": 99999,
+    "from": "2024-12-16T06:30:00",
+    "to": "2026-12-14T11:30:00",
+    "scope_note": "Broker terminal storage caps at 100k bars/TF: full 2y execution replay impossible for M1/M5. Execution replay covers full stored M1 depth; H1 structural counts cover ~2y. First 1000 M1 bars = tracker warmup (no confirmations). Pre-window D03 extensions not retro-applied (U8-B).",
+    "M5_from": "2025-07-18T08:55:00",
+    "M1_from": "2026-09-03T02:22:00"
+  },
+  "events": {
+    "episodes": 7756,
+    "confirmations_m1": 515,
+    "confirmations_m5": 129,
+    "eligible": 215,
+    "rejected_no_tjl1": 0,
+    "rejected_occupied": 80,
+    "rejected_tp_side": 45,
+    "invalidated_open_episodes": 45,
+    "rejected_repeat_zone": 255,
+    "unclassified_m1_breaks": 1474,
+    "sweeps_returned": 1127,
+    "sweeps_excessive": 1380,
+    "rejected_sweep_setup": 0,
+    "rejected_broker_distance": 3,
+    "aoi_rebuilds": 8332,
+    "aoi_zones_created": 24488,
+    "aoi_episodes_started": 3118,
+    "aoi_exit_no_legs": 2111,
+    "aoi_exit_m1_only": 506,
+    "aoi_exit_m5_only": 13,
+    "aoi_exit_both_legs_no_trade": 0,
+    "aoi_passthrough_up": 57,
+    "aoi_passthrough_down": 49,
+    "aoi_ended_by_rebuild": 442,
+    "tjl2_candidates": 2719,
+    "tjl2_activated": 2651,
+    "qml_candidates_nonexecutable_R1": 5299,
+    "m1_mss_events": 8020,
+    "m1_choch_events": 4045
+  },
+  "metrics": {
+    "trades": 215,
+    "wins": 81,
+    "win_rate_pct": 37.67,
+    "profit_factor": 1.13,
+    "expectancy_usd": 5.74,
+    "net_pnl": 1234.38,
+    "final_balance": 11234.38,
+    "max_drawdown_usd": 1596.4,
+    "max_consecutive_losses": 11,
+    "trades_per_month": 63.72,
+    "avg_stop_distance": 8.8547,
+    "avg_monetary_risk_usd": 75.5691,
+    "avg_reward_risk": 3.0952,
+    "sl_frequency_pct": 64.65
+  },
+  "breakdowns": {
+    "by_direction": {
+      "SELL": {
+        "trades": 103,
+        "net_pnl": 1223.9
+      },
+      "BUY": {
+        "trades": 112,
+        "net_pnl": 10.48
+      }
+    },
+    "by_family": {
+      "TJL2": {
+        "trades": 188,
+        "net_pnl": 1531.14
+      },
+      "AOI": {
+        "trades": 27,
+        "net_pnl": -296.76
+      }
+    },
+    "by_confirmation": {
+      "M1:MSS": {
+        "trades": 137,
+        "net_pnl": 663.17
+      },
+      "M1:CHoCH": {
+        "trades": 25,
+        "net_pnl": 199.11
+      },
+      "DUAL:M1+M5": {
+        "trades": 27,
+        "net_pnl": -296.76
+      },
+      "M5:ENGULFING": {
+        "trades": 26,
+        "net_pnl": 668.86
+      }
+    },
+    "by_sl_basis": {
+      "ZONE_BOUNDARY": {
+        "trades": 195,
+        "net_pnl": 227.82
+      },
+      "SWEEP_EXTREME": {
+        "trades": 20,
+        "net_pnl": 1006.56
+      }
+    }
+  },
+  "family": {
+    "TJL2": {
+      "trades": 215,
+      "net": 1234.38
+    },
+    "QML": {
+      "trades": 0,
+      "candidates_nonexecutable_R1": 5299
+    }
+  }
+}
